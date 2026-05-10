@@ -171,3 +171,24 @@ https://github.com/CHARAN1920NANI
 # ⭐ Conclusion
 
 This project demonstrates how Machine Learning and NLP can automate customer support systems efficiently. It is a beginner-friendly project that provides practical exposure to text classification techniques using Python.
+# 📷 Sample Output
+
+## 🔹 Model Accuracy
+
+```text
+Model Accuracy: 0.50
+```
+
+---
+
+## 🔹 Predicted Ticket Category
+
+```text
+Predicted Category: Billing
+```
+
+---
+
+## 🔹 Output Graph
+
+![Support Ticket Categories](images/sample_output.png)
